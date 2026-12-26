@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "campaign": "ARSENAL / CYBER OPS",
+  "callsign": "ghost-editor",
+  "classification": "Python",
+  "glyph": "λ",
+  "monogram": "GE",
+  "palette": {
+    "id": "acid",
+    "accent": "#C1FF4D",
+    "name": "Acid Terminal"
+  },
+  "source": {
+    "fullName": "kurbaitaev/ghost-editor",
+    "url": "https://github.com/kurbaitaev/ghost-editor",
+    "license": "MIT"
+  },
+  "description": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex."
+}

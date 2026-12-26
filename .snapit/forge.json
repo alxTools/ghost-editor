@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "generatedAt": "2026-12-26T05:59:23.533Z",
+  "source": {
+    "fullName": "kurbaitaev/ghost-editor",
+    "url": "https://github.com/kurbaitaev/ghost-editor",
+    "license": "MIT",
+    "defaultBranch": "main"
+  },
+  "fork": {
+    "fullName": "alxTools/ghost-editor",
+    "url": "https://github.com/alxTools/ghost-editor",
+    "owner": "alxTools"
+  },
+  "target": {
+    "installRoot": "/opt/github-apps",
+    "label": "VPL8"
+  },
+  "statusPath": [
+    "discovered",
+    "preparing",
+    "pending",
+    "installing",
+    "installed"
+  ],
+  "rules": [
+    "Star is discovery only",
+    "Fork before changing anything",
+    "Commit + push every adaptation",
+    "Pending is not installed",
+    "Clone only — never execute repository scripts"
+  ]
+}
